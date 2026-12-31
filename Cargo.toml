@@ -1,0 +1,22 @@
+[workspace]
+resolver = "3"
+members = [
+    "vendor/tinyasr",
+    "crates/tinyhand-core",
+    "crates/tinyhand-audio",
+    "crates/tinyhand-macos",
+    "crates/tinyhand",
+    "crates/tinyhand-ui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

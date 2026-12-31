@@ -1,0 +1,59 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Built macOS bundles & release archives
+/dist/
+*.app/
+*.dmg
+*.pkg
+*.zip
+*.sha256
+
+# Downloaded TinyASR models (users download via Models tab; never commit)
+*.tzf
+*.tzf.gz
+*.onnx
+*.onnx.gz
+*.bin
+*.bin.gz
+*.tpar
+*.tpar.gz
+
+# Local runtime state, config, sockets, logs, temp files
+config.toml
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sock
+*.pid
+*.log
+*.tmp
+
+# Secrets, signing certificates, notarization credentials & env files
+.env
+.env.*
+*.p12
+*.cer
+*.crt
+*.pem
+*.key
+*.mobileprovision
+*notary*.json
+*credentials*.json
+
+# macOS Finder & metadata clutter
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor / IDE local settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

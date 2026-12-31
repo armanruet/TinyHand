@@ -1,0 +1,9 @@
+[package]
+name = "tinyhand-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cpal = "0.15"
+rtrb = "0.3"

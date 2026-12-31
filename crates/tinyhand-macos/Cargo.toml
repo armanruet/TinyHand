@@ -1,0 +1,11 @@
+[package]
+name = "tinyhand-macos"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+tinyhand-core = { path = "../tinyhand-core" }
+
+[build-dependencies]
+cc = "1"

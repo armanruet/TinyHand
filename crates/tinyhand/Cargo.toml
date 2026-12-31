@@ -1,0 +1,12 @@
+[package]
+name = "tinyhand"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde_json = "1"
+tinyasr = { path = "../../vendor/tinyasr" }
+tinyhand-audio = { path = "../tinyhand-audio" }
+tinyhand-core = { path = "../tinyhand-core" }
+tinyhand-macos = { path = "../tinyhand-macos" }
